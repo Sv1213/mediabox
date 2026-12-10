@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: mediabox
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MAX_DOWNLOAD_MB
+        value: "500"
