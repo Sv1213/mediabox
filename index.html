@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b14">
+  <meta name="description" content="MediaBox — загрузка видео и аудио по ссылке.">
+  <title>MediaBox — скачивай легко</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#"><span class="brand-icon">↓</span><span>media<span class="brand-accent">box</span></span></a>
+    <span class="status"><i></i> Онлайн-загрузчик</span>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span></span> ТВОИ МЕДИА — В ОДНОМ МЕСТЕ</div>
+      <h1>Сохраняй то,<br><em>что вдохновляет.</em></h1>
+      <p class="lead">Вставь ссылку — выбери формат и качество. Просто, быстро и без лишних действий.</p>
+    </section>
+
+    <section class="panel">
+      <label class="field-label" for="url">Ссылка на публикацию</label>
+      <div class="url-box">
+        <span class="link-icon">↗</span>
+        <input id="url" type="url" placeholder="Вставь ссылку сюда..." autocomplete="url">
+        <button id="paste" class="paste-btn" type="button">Вставить</button>
+      </div>
+      <div class="platforms" aria-label="Поддерживаемые платформы">
+        <span class="platform yt">▶ YouTube</span><span class="platform tt">♪ TikTok</span>
+        <span class="platform ig">◎ Instagram</span><span class="platform x">𝕏</span>
+        <span class="platform pin">℘ Pinterest</span>
+      </div>
+      <div class="divider"></div>
+      <div class="section-head"><span>Что скачиваем?</span><small>ВЫБЕРИ ФОРМАТ</small></div>
+      <div class="mode-grid">
+        <button class="mode active" data-mode="video" type="button"><span class="mode-icon">▻</span><b>Видео</b><small>MP4</small></button>
+        <button class="mode" data-mode="image" type="button"><span class="mode-icon">▧</span><b>Фото</b><small>JPG / PNG / WebP</small></button>
+        <button class="mode" data-mode="audio" type="button"><span class="mode-icon">♫</span><b>Только звук</b><small>MP3</small></button>
+      </div>
+      <div id="quality-wrap" class="quality-wrap">
+        <label class="field-label" for="quality">Качество видео</label>
+        <select id="quality"><option value="2160">4K · 2160p (если доступно)</option><option value="1080" selected>Full HD · 1080p</option><option value="720">HD · 720p</option><option value="480">480p</option><option value="360">360p</option></select>
+      </div>
+      <button id="download" class="download-btn" type="button"><span>↓</span> Скачать</button>
+      <div id="message" class="message" role="status" aria-live="polite"></div>
+      <p class="fineprint">Фото пока скачиваются по прямым ссылкам на файлы. Скачивай только материалы, на которые у тебя есть права или разрешение владельца.</p>
+    </section>
+
+    <section class="features">
+      <article><span>✦</span><div><b>Без лишнего</b><p>Минималистичный интерфейс без перегруза.</p></div></article>
+      <article><span>◈</span><div><b>Выбор качества</b><p>Доступные варианты зависят от оригинала.</p></div></article>
+      <article><span>⌁</span><div><b>На любом устройстве</b><p>Адаптирован для телефона и компьютера.</p></div></article>
+    </section>
+    <footer>© 2026 MediaBox <span>Не связан с перечисленными платформами.</span></footer>
+  </main>
+  <script src="/app.js"></script>
+</body></html>
